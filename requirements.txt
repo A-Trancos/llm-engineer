@@ -1,0 +1,8 @@
+anthropic
+python-dotenv
+jupyter
+pandas
+chromadb
+sentence-transformers
+langgraph
+ragas
