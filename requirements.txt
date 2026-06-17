@@ -1,4 +1,7 @@
-anthropic
+openai
+ollama
+requests
+beautifulsoup4
 python-dotenv
 jupyter
 pandas
